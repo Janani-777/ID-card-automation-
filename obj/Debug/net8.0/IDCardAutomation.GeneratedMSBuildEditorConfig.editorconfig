@@ -1,0 +1,153 @@
+is_global = true
+build_property.TargetFramework = net8.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = IDCardAutomation
+build_property.RootNamespace = IDCardAutomation
+build_property.ProjectDir = J:\asset management system\IDCardAutomation\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 8.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = J:\asset management system\IDCardAutomation
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 8.0
+build_property.EnableCodeStyleSeverity = 
+
+[J:/asset management system/IDCardAutomation/Pages/Account/ForgotPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxGb3Jnb3RQYXNzd29yZC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Account/Logout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxMb2dvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Account/ResetPassword.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxSZXNldFBhc3N3b3JkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Account/SignIn.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxTaWduSW4uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Account/SignUp.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWNjb3VudFxTaWduVXAuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/AddEmployee.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRkRW1wbG95ZWUuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/AddStudent.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQWRkU3R1ZGVudC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/ClearanceForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcQ2xlYXJhbmNlRm9ybS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Dashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGFzaGJvYXJkLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/DeliverStatus.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVsaXZlclN0YXR1cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Department/ClearanceRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVwYXJ0bWVudFxDbGVhcmFuY2VSZXF1ZXN0cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Department/ClearanceStatus.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRGVwYXJ0bWVudFxDbGVhcmFuY2VTdGF0dXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/DTS/DTSClearanceRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRFRTXERUU0NsZWFyYW5jZVJlcXVlc3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/EditEmployee.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRWRpdEVtcGxveWVlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/EditStudent.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRWRpdFN0dWRlbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/EmployeeStatus.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRW1wbG95ZWVTdGF0dXMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Error.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcRXJyb3IuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/HrDashboard.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSHJEYXNoYm9hcmQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/HR/PendingResignations.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSFJcUGVuZGluZ1Jlc2lnbmF0aW9ucy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Index.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcSW5kZXguY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Library/LibraryClearanceRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcTGlicmFyeVxMaWJyYXJ5Q2xlYXJhbmNlUmVxdWVzdHMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/OsaStudentRequests.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcT3NhU3R1ZGVudFJlcXVlc3RzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Privacy.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUHJpdmFjeS5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/ReissueForm.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVpc3N1ZUZvcm0uY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/ReissueOptions.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVpc3N1ZU9wdGlvbnMuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/ReissueStatus.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcUmVpc3N1ZVN0YXR1cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Shared/_ValidationScriptsPartial.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/StudentStatus.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU3R1ZGVudFN0YXR1cy5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/ViewEmployee.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmlld0VtcGxveWVlLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/ViewStudent.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcVmlld1N0dWRlbnQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/_ViewImports.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/_ViewStart.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
+build_metadata.AdditionalFiles.CssScope = 
+
+[J:/asset management system/IDCardAutomation/Pages/Shared/_Layout.cshtml]
+build_metadata.AdditionalFiles.TargetPath = UGFnZXNcU2hhcmVkXF9MYXlvdXQuY3NodG1s
+build_metadata.AdditionalFiles.CssScope = b-zg3earwxye
